@@ -4,4 +4,4 @@
 set -e
 git push origin main
 git push origin "$(git subtree split --prefix app main)":refs/heads/gh-pages --force
-echo "Publicado: https://code-comunicacao.github.io/aprova-alepe-tic/"
+echo "Publicado: https://irondosantos.github.io/aprova-alepe-tic/"
