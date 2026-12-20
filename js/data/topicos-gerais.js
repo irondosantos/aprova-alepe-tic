@@ -111,5 +111,59 @@ window.TOPICOS.push(
     teoria: `
 <p>Este tópico reúne as questões reais de <b>legislação específica e realidade regional de outros estados</b> (Amazonas, Rondônia, Goiás, Ceará, Porto Velho). Elas foram mantidas porque fazem parte das provas, mas <b>não cairão na ALEPE</b> com esse conteúdo.</p>
 <p>Use-as para conhecer o <b>estilo</b> das bancas ao cobrar legislação local — formato que a ALEPE repetirá com o Regimento Interno, a Constituição de Pernambuco e o Estatuto dos servidores de PE. Por isso o peso na trilha é mínimo.</p>`
+  },
+  {
+    id: "fin", grupo: "gerais", nome: "AFO e Finanças Públicas (Lei 4.320 e LRF)", incidencia: 0, peso: 6, dificuldade: 3,
+    editais: ["ALEPE 2014 (Direito Financeiro nos Conhecimentos Gerais)", "Curso preparatório ALEPE"],
+    teoria: `
+<h3>Por que estudar</h3>
+<p>O curso preparatório da ALEPE dedica um bloco inteiro a Administração Financeira e Orçamentária. A matéria é muito "decoreba de lei": PPA/LDO/LOA (art. 165 da CF), Lei 4.320/64 e LRF.</p>
+<h3>O essencial</h3>
+<ul>
+<li><b>PPA</b> 4 anos; <b>LDO</b> metas e prioridades + Anexos de Metas e Riscos Fiscais; <b>LOA</b> fiscal, investimento das estatais e seguridade.</li>
+<li><b>Receita</b>: previsão → lançamento → arrecadação → recolhimento (regime de caixa). <b>Despesa</b>: empenho → liquidação → pagamento (regime de competência).</li>
+<li><b>Créditos adicionais</b>: suplementar (reforço), especial (sem dotação, lei específica), extraordinário (urgente e imprevisível, por MP).</li>
+<li><b>Restos a pagar</b>: empenhados e não pagos até 31/12 (processados = liquidados).</li>
+<li><b>LRF</b>: pessoal até 60% da RCL nos estados (Legislativo + TCE 3%); limite prudencial de 95%; limitação de empenho bimestral.</li>
+</ul>
+<p>Veja as notas completas em <a href="#/material/fin">Material do curso → AFO</a>.</p>
+<p class="pegadinha">Pegadinha: o lançamento não ocorre em todas as receitas; a LOA pode autorizar créditos suplementares e operações de crédito sem ferir a exclusividade.</p>`
+  },
+  {
+    id: "info", grupo: "gerais", nome: "Noções de Informática (usuário)", incidencia: 0, peso: 4, dificuldade: 1,
+    editais: ["Curso preparatório ALEPE", "Conhecimentos básicos de cargos não TI"],
+    teoria: `
+<p>Informática de usuário (hardware, Windows, navegadores, e-mail, segurança e Google Workspace). Para o cargo de TI é revisão rápida, mas as questões do curso ajudam a fixar portas de e-mail, atalhos e tipos de malware.</p>
+<ul>
+<li><b>SMTP</b> envia; <b>POP3</b> baixa; <b>IMAP</b> sincroniza (143/993).</li>
+<li><b>Cco</b> oculta destinatários; Responder a todos não inclui os de Cco.</li>
+<li>Worm se propaga sozinho; vírus precisa de hospedeiro; ransomware sequestra dados.</li>
+<li>Software livre: 4 liberdades (executar, estudar, redistribuir, modificar e distribuir).</li>
+</ul>
+<p>Veja as notas completas em <a href="#/material/info">Material do curso → Informática</a>.</p>`
+  },
+  {
+    id: "penal", grupo: "gerais", nome: "Direito Penal", incidencia: 0, peso: 4, dificuldade: 2,
+    editais: ["Curso preparatório ALEPE"],
+    teoria: `
+<ul>
+<li><b>Tempo do crime</b>: atividade; <b>lugar</b>: ubiquidade (LUTA).</li>
+<li>Lei mais benéfica retroage, mesmo após o trânsito em julgado; leis temporárias e excepcionais são ultra-ativas.</li>
+<li>Crimes contra a Administração: <b>exigir</b> = concussão; <b>solicitar/receber</b> = corrupção passiva; interesse pessoal = prevaricação; peculato culposo admite extinção da punibilidade pela reparação antes da sentença irrecorrível.</li>
+<li>Funcionário público penal (art. 327) é conceito amplo: inclui quem exerce função transitória e sem remuneração.</li>
+</ul>
+<p>Veja as notas completas em <a href="#/material/penal">Material do curso → Direito Penal</a>.</p>`
+  },
+  {
+    id: "procpenal", grupo: "gerais", nome: "Direito Processual Penal", incidencia: 0, peso: 4, dificuldade: 2,
+    editais: ["Curso preparatório ALEPE"],
+    teoria: `
+<ul>
+<li>Lei processual tem aplicação imediata (tempus regit actum); normas mistas retroagem se benéficas.</li>
+<li>Inquérito: escrito, sigiloso, inquisitivo, dispensável e indisponível (o delegado não arquiva).</li>
+<li>Ação penal: denúncia em 5 dias (preso) ou 15 (solto); decadência de 6 meses; renúncia unilateral × perdão bilateral.</li>
+<li>Preventiva nunca de ofício; revisão a cada 90 dias. Temporária: 5 + 5 dias (hediondos 30 + 30).</li>
+</ul>
+<p>Veja as notas completas em <a href="#/material/procpenal">Material do curso → Processo Penal</a>.</p>`
   }
 );

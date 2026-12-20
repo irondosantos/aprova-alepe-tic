@@ -34,7 +34,7 @@
   const esc = s => String(s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   const norm = s => String(s).toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "");
   const pct = (a, b) => (b ? Math.round((100 * a) / b) : 0);
-  const chipBanca = b => `<span class="chip ${norm(b)}">${esc(b)}</span>`;
+  const chipBanca = b => (!b || b === "—") ? "" : `<span class="chip ${norm(b)}">${esc(b)}</span>`;
   const estrelas = n => "●".repeat(n) + "○".repeat(3 - n);
   function embaralhar(arr) {
     const a = arr.slice();
@@ -244,9 +244,9 @@
       </div>`;
     const porPeso = g => TOP.filter(t => t.grupo === g).sort((a, b) => b.peso - a.peso || b.dificuldade - a.dificuldade);
     app.innerHTML = `
-      <p class="rotulo">21 tópicos · em ordem de peso</p><h1>Trilha de <em>estudo</em></h1>
+      <p class="rotulo">${TOP.length} tópicos · em ordem de peso</p><h1>Trilha de <em>estudo</em></h1>
       <p class="sub">Ordem de <b>peso</b> (incidência nos editais e número de questões nas provas) e, no mesmo peso, de <b>dificuldade</b>. Na ALEPE 2014, Conhecimentos Gerais e Específicos valeram 50 questões cada — estude os dois blocos em paralelo.</p>
-      ${bloco("Conhecimentos Gerais", "Português, Raciocínio Lógico, Direito Constitucional e Administrativo, Processo Legislativo e Regimento.", porPeso("gerais"))}
+      ${bloco("Conhecimentos Gerais", "Português, Raciocínio Lógico, Direito Constitucional e Administrativo, AFO, Penal e Processo Penal, Informática, Processo Legislativo e Regimento.", porPeso("gerais"))}
       ${bloco("Conhecimentos Específicos de TI", "Conteúdos recorrentes nos editais de TIC das Assembleias (ALEPE 2014, ALESC 2024, ALEAM 2025, ALEMS 2025, ALEP-PR 2024, ALETO 2023, ALESP 2022) e nas provas 2025–2026.", porPeso("ti"))}`;
   }
 
@@ -270,6 +270,7 @@
           <div><b>Editais em que aparece:</b> <span class="muted">${t.editais.map(esc).join(" · ")}</span></div>
           <span class="spacer"></span>
           ${nDisc ? `<a class="btn" href="#/discursivas">Discursivas do tema (${nDisc})</a>` : ""}
+          ${materia(id) ? `<a class="btn" href="#/material/${id}">Material do curso (${materia(id).aulas.length} aulas)</a>` : ""}
           <a class="btn pri" href="#/questoes?t=${id}">Resolver ${d.total} questões →</a>
         </div>
       </div>`;
@@ -283,7 +284,7 @@
     return Object.fromEntries(new URLSearchParams(q));
   }
 
-  const origemDe = q => q.semana ? "semana" : q.simulado ? "simulado" : q.real ? "real" : "inedita";
+  const origemDe = q => q.curso ? "curso" : q.semana ? "semana" : q.simulado ? "simulado" : q.real ? "real" : "inedita";
   function vQuestoes() {
     const p = parseQuery();
     const filtros = { t: p.t || "", banca: p.banca || "", tipo: p.tipo || "", status: p.status || "", origem: p.origem || "" };
@@ -306,7 +307,7 @@
     const opt = (v, l, sel) => `<option value="${v}" ${v === sel ? "selected" : ""}>${l}</option>`;
     return `<div class="filtros">
       <label class="campo">Tópico<select id="fT">${opt("", "Todos", f.t)}<optgroup label="Conhecimentos Gerais">${TOP.filter(t => t.grupo === "gerais").map(t => opt(t.id, esc(t.nome), f.t)).join("")}</optgroup><optgroup label="TI">${TOP.filter(t => t.grupo === "ti").map(t => opt(t.id, esc(t.nome), f.t)).join("")}</optgroup></select></label>
-      <label class="campo">Origem<select id="fO">${opt("", "Todas", f.origem)}${opt("real", "Só provas reais", f.origem)}${opt("inedita", "Só inéditas", f.origem)}${opt("semana", "Atualidades TIC da semana", f.origem)}${opt("simulado", "Simulado ALEPE (sem gabarito oficial)", f.origem)}</select></label>
+      <label class="campo">Origem<select id="fO">${opt("", "Todas", f.origem)}${opt("real", "Só provas reais", f.origem)}${opt("inedita", "Só inéditas", f.origem)}${opt("curso", "Listas do curso preparatório", f.origem)}${opt("semana", "Atualidades TIC da semana", f.origem)}${opt("simulado", "Simulado ALEPE (sem gabarito oficial)", f.origem)}</select></label>
       <label class="campo">Banca<select id="fB">${opt("", "Todas", f.banca)}${BANCAS().map(b => opt(b, b, f.banca)).join("")}</select></label>
       <label class="campo">Formato<select id="fTi">${opt("", "Todos", f.tipo)}${opt("me", "Múltipla escolha", f.tipo)}${opt("ce", "Certo/Errado", f.tipo)}</select></label>
       <label class="campo">Situação<select id="fS">${opt("", "Todas", f.status)}${opt("nao", "Não resolvidas", f.status)}${opt("erradas", "Erradas", f.status)}</select></label>
@@ -327,7 +328,7 @@
     return `
       <div class="q-meta">
         <span class="progresso-sessao">Questão ${num} de ${total}</span><span class="spacer"></span>
-        ${q.simulado ? `<span class="chip simulado">Simulado</span>` : q.semana ? `<span class="chip semana">Atualidade TIC</span>` : q.real ? `<span class="chip real">Prova real</span>` : `<span class="chip">Inédita</span>`}
+        ${q.curso ? `<span class="chip real">Lista do curso</span>` : q.simulado ? `<span class="chip simulado">Simulado</span>` : q.semana ? `<span class="chip semana">Atualidade TIC</span>` : q.real ? `<span class="chip real">Prova real</span>` : `<span class="chip">Inédita</span>`}
         ${chipBanca(q.banca)}<span class="chip">${q.tipo === "ce" ? "Certo/Errado" : "Múltipla escolha"}</span>${q.real ? "" : `<span class="chip">dif. ${estrelas(q.dif)}</span>`}
       </div>
       <div class="assunto">${esc(t ? t.nome : q.t)} › ${esc(q.assunto)}</div>
@@ -351,7 +352,7 @@
     });
     const gab = q.tipo === "ce" ? (q.correta === 0 ? "CERTO" : "ERRADO") : LETRAS[q.correta];
     $("#fb").innerHTML = `
-      <div class="resultado ${certo ? "ok" : "bad"}">${certo ? "✓ Você acertou." : `✗ Resposta incorreta. Gabarito${q.simulado ? " (elaborado pelo app — o simulado não tem gabarito oficial)" : q.real ? " oficial" : ""}: ${gab}.`}
+      <div class="resultado ${certo ? "ok" : "bad"}">${certo ? "✓ Você acertou." : `✗ Resposta incorreta. Gabarito${q.simulado ? " (elaborado pelo app — o simulado não tem gabarito oficial)" : q.gabApp ? " (elaborado pelo app — a lista do curso não trazia gabarito)" : q.curso ? " (da lista do curso, conferido)" : q.real ? " oficial" : ""}: ${gab}.`}
         <span style="font-weight:400"> Assunto: <b>${esc(q.assunto)}</b>.${certo ? "" : " A questão foi para a fila de revisão."}</span></div>
       ${q.com ? `<div class="comentario"><b>Comentário:</b> ${q.com}</div>` : ""}
       ${q.fonte ? `<p class="muted" style="margin-top:.6rem">Notícia de origem: <a href="${esc(q.fonte)}" target="_blank" rel="noopener">${esc(q.fonte.replace(/^https?:\/\//, "").split("/")[0])}</a></p>` : ""}
@@ -429,7 +430,7 @@
         <div class="filtros">
           <label class="campo">Número de questões<select id="sN"><option>20</option><option selected>40</option><option>60</option><option value="999">Todas</option></select></label>
           <label class="campo">Conteúdo<select id="sG"><option value="">Gerais + TI (como na prova)</option><option value="gerais">Só Conhecimentos Gerais</option><option value="ti">Só TI</option></select></label>
-          <label class="campo">Origem<select id="sO"><option value="">Todas</option><option value="real">Só provas reais</option><option value="inedita">Só inéditas</option><option value="semana">Atualidades TIC da semana</option><option value="simulado">Simulado ALEPE</option></select></label>
+          <label class="campo">Origem<select id="sO"><option value="">Todas</option><option value="real">Só provas reais</option><option value="inedita">Só inéditas</option><option value="curso">Listas do curso preparatório</option><option value="semana">Atualidades TIC da semana</option><option value="simulado">Simulado ALEPE</option></select></label>
           <label class="campo">Banca<select id="sB"><option value="">Todas</option>${BANCAS().map(b => `<option>${b}</option>`).join("")}</select></label>
           <label class="campo">Tempo por questão<select id="sT"><option value="2.7">2,7 min (ritmo FCC/ALEPE)</option><option value="3" selected>3 min</option><option value="0">Sem cronômetro</option></select></label>
           <button class="btn pri" id="sGo">Iniciar simulado</button>
@@ -773,6 +774,45 @@ Atribua pontos a cada quesito do espelho (a soma dos itens é a nota_total, de 0
     }
   }
 
+
+  // ---------------------------------------------------------------- MATERIAL DO CURSO
+  const MATERIAL = window.MATERIAL_CURSO || [];
+  const materia = id => MATERIAL.find(m => m.id === id);
+  function vMaterial(id) {
+    const qsCurso = t => todas().filter(q => q.curso && (!t || q.t === t)).length;
+    if (!id) {
+      app.innerHTML = `
+        <p class="rotulo">Curso preparatório ALEPE</p><h1>Material <em>do curso</em></h1>
+        <p class="sub">Notas de estudo organizadas pela sequência de aulas do curso preparatório para a ALEPE, escritas pelo app a partir da lei e da doutrina, e ${qsCurso().toLocaleString("pt-BR")} questões de provas públicas usadas nas listas do curso, com gabarito e comentário. As apostilas originais são material licenciado e não foram reproduzidas.</p>
+        <div class="card" style="padding:0">
+          ${MATERIAL.map((m, i) => `
+            <div class="trilha-item" style="${i ? "border-top:1px solid var(--line)" : ""}">
+              <div class="pos">${String(i + 1).padStart(2, "0")}</div>
+              <div><h3>${esc(m.titulo)}</h3><div class="muted">${esc(m.resumo)}</div><div class="muted">${m.aulas.length} aulas · ${qsCurso(m.id)} questões das listas</div></div>
+              <div class="acao row"><a class="btn sm" href="#/material/${m.id}">Estudar</a>${qsCurso(m.id) ? `<a class="btn sm pri" href="#/questoes?t=${m.id}&origem=curso">Questões</a>` : ""}</div>
+            </div>`).join("")}
+        </div>`;
+      return;
+    }
+    const m = materia(id);
+    if (!m) return vNaoEncontrado();
+    const n = qsCurso(id);
+    app.innerHTML = `
+      <p><a href="#/material">← Material do curso</a></p>
+      <p class="rotulo">Curso preparatório ALEPE · ${m.aulas.length} aulas</p><h1>${esc(m.titulo)}</h1>
+      <p class="sub">${esc(m.resumo)}</p>
+      ${m.aulas.map((a, i) => `
+        <details class="card teoria"${i === 0 ? " open" : ""}>
+          <summary><b>Aula ${i + 1} · ${esc(a.titulo)}</b></summary>
+          ${a.html}
+        </details>`).join("")}
+      <div class="card"><div class="row">
+        ${topico(id) ? `<a class="btn" href="#/topico/${id}">Teoria enxuta do tópico</a>` : ""}
+        <span class="spacer"></span>
+        ${n ? `<a class="btn pri" href="#/questoes?t=${id}&origem=curso">Resolver ${n} questões das listas →</a>` : `<a class="btn pri" href="#/questoes?t=${id}">Resolver questões do tema →</a>`}
+      </div></div>`;
+  }
+
   // ---------------------------------------------------------------- EDITAIS
   // ---------------------------------------------------------------- ATUALIDADES DA SEMANA
   function vSemana() {
@@ -903,6 +943,7 @@ Atribua pontos a cada quesito do espelho (a soma dos itens é a nota_total, de 0
     const rotas = {
       painel: vPainel, trilha: vTrilha, questoes: vQuestoes, simulado: vSimulado, revisao: vRevisao,
       discursivas: vDiscursivas, editais: vEditais, config: vConfig, provas: vProvas, semana: vSemana,
+      material: () => vMaterial(partes[1]),
       topico: () => vTopico(partes[1]), discursiva: () => vDiscursiva(partes[1])
     };
     (rotas[r] || vNaoEncontrado)();
