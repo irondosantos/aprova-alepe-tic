@@ -1,0 +1,3 @@
+# Direito Financeiro — Tópico 3 (gabarito elaborado pelo app)
+8|fin|LOA não aprovada a tempo|Sem LOA no início do exercício, a LDO costuma disciplinar a execução provisória do projeto — por exemplo, por duodécimos (A). Não há aprovação tácita nem prorrogação automática da LOA anterior. O Legislativo pode rejeitar o projeto (art. 166, § 8º).|GAB=A
+9|fin|Descentralização de créditos — destaque|A descentralização de créditos entre órgãos distintos (do Gabinete do Governador para o TJ) é destaque, ou descentralização externa. Provisão é a descentralização interna, dentro do mesmo órgão (B).|GAB=B

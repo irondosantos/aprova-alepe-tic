@@ -1,0 +1,9 @@
+# Direito Financeiro — Restos a pagar (gabarito elaborado pelo app)
+1|fin|Restos a pagar processados|Despesas empenhadas e liquidadas, mas não pagas até 31/12, são restos a pagar processados (C). Os não processados foram empenhados e não liquidados.|GAB=C
+2|fin|Restos a pagar processados|Despesa pendente apenas do pagamento — o último estágio — já foi empenhada e liquidada: inscreve-se em restos a pagar processados (E).|GAB=E
+3|fin|Cancelamento de restos a pagar|Se o serviço foi contratado, prestado e empenhado, o credor tem direito ao pagamento. Falta de dotação ou divergência política não autorizam o cancelamento, que só cabe diante de irregularidade no cumprimento da obrigação (B).|GAB=B
+4|fin|Regime orçamentário da despesa|Lei 4.320, art. 35, II: pertencem ao exercício as despesas nele legalmente empenhadas. A despesa é reconhecida em 2024 e, não liquidada, inscrita em restos a pagar não processados (B).|GAB=B
+6|SKIP|regra de bloqueio/cancelamento de RPNP alterada por decretos recentes — conferir no Decreto 93.872/1986 atualizado
+6b|SKIP|depende de quadro não reproduzido
+7|SKIP|depende de quadro não reproduzido
+8|fin|Restos a pagar — natureza|RPNP não são, necessariamente, obrigações exigíveis: só passam a ser com a liquidação (E). O pagamento de RAP é extraorçamentário no exercício seguinte. Os processados já foram liquidados, e a despesa segue o regime de competência orçamentária (art. 35), não o de caixa.|GAB=E

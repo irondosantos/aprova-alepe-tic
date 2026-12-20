@@ -1,0 +1,8 @@
+# Processo Penal — aula 31.10 (inquérito policial) (gabarito elaborado pelo app)
+2|procpenal|Inquérito — oficiosidade|Na ação pública incondicionada, a autoridade policial instaura o inquérito de ofício, sem provocação: é a oficiosidade (E).|GAB=E
+3|procpenal|Indeferimento da instauração do inquérito|Art. 5º, § 2º, do CPP: do despacho que indeferir o requerimento de abertura de inquérito cabe recurso para o chefe de Polícia (C).|GAB=C
+4|procpenal|Diligências do art. 6º|A autoridade deve apreender os objetos relacionados ao fato após liberados pelos peritos criminais (art. 6º, II) (A). As demais deturpam o texto legal.|GAB=A
+5|procpenal|Arquivamento do inquérito|F – V – V (E). Após o arquivamento, a polícia pode fazer novas pesquisas se tiver notícia de outras provas (art. 18). O MP só pede a devolução para diligências imprescindíveis (art. 16), e o delegado não arquiva o inquérito (art. 17).|GAB=E
+6|procpenal|Inquérito nos crimes de ação privada|Na calúnia (ação privada), o inquérito só se instaura a requerimento de quem tenha qualidade para intentar a ação (art. 5º, § 5º) (D).|GAB=D
+7|procpenal|Inquérito policial — providências|V – V – V (E). Informações sobre filhos do preso (art. 6º, X), reprodução simulada (art. 7º) e autos que aguardam a iniciativa do ofendido nos crimes de ação privada (art. 19).|GAB=E
+9|procpenal|Arquivamento — revisão pedida pela vítima|Art. 28, § 1º, do CPP (Pacote Anticrime): a vítima que discordar do arquivamento pode, em 30 dias da comunicação, submeter a matéria à revisão da instância competente do MP (B).|GAB=B

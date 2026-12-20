@@ -1,0 +1,65 @@
+# Informática — caderno do curso (gabarito elaborado pelo app)
+1|info|Meios de armazenamento|HD, fita e disquete gravam por magnetização (1). CD, DVD e Blu-ray são lidos por laser (2). SSD, pendrive e cartão SD usam memória flash, eletrônica (3). Sequência 1 – 2 – 3 (D).|GAB=D
+2|info|Bits e bytes|Cada bit tem 2 estados; 8 bits geram 2⁸ = 256 combinações (B).|GAB=B
+3|info|Periféricos de entrada|O mouse envia dados ao computador: é periférico de entrada (A). Monitor, caixa de som, impressora e fone são de saída.|GAB=A
+4|info|Hardware × software; memória RAM|II e III corretas (B). O sistema operacional é software, não hardware. A RAM é volátil e perde o conteúdo ao desligar.|GAB=B
+5|info|Componentes do computador|HD e SSD armazenam de forma permanente (não volátil) o sistema, os programas e os dados (B). A RAM é volátil; a GPU acelera também IA e vídeo; a CPU é central no desempenho.|GAB=B
+6|info|Hardware × software|O software faz a intermediação entre usuário e hardware, transformando comandos em operações que o hardware executa (B).|GAB=B
+7|info|USB|II e III corretas (D). O USB não é exclusivo de armazenamento — serve a teclados, mouses, impressoras etc. O OTG permite ligar periféricos ao smartphone, e o USB4 chega a 40 Gbps.|GAB=D
+8|info|CPU|A CPU executa as instruções dos programas (B). Ela não é periférico nem gabinete, e o BIOS/UEFI fica em memória da placa-mãe.|GAB=B
+9|info|Componentes de hardware|Só II está correta (D). A RAM é volátil, e a fonte converte a energia da tomada, mas não supre a falta dela — isso é papel do nobreak.|GAB=D
+10|info|Dispositivos de entrada e saída|O disco rígido lê e grava dados (entrada e saída) e armazena informação (A).|GAB=A
+1b|info|Obsolescência tecnológica|Sistema operacional = software (2). Disco ótico = hardware (1). Formato proprietário = formato (3). Unidade de disco rígido = hardware (1). Sequência 2 – 1 – 3 – 1 (C).|GAB=C
+3b|info|Processo eletrônico — garantias|Facilitar a comunicação ao usuário = acessibilidade (3). Sistemas que trabalham em conjunto = interoperabilidade (1). Não depender de plataforma específica = independência de plataforma (2). Prontidão da informação = disponibilidade (4). Sequência 3 – 1 – 2 – 4 (B).|GAB=B
+4b|info|Conceitos de computação|Recursos que crescem e diminuem = escalabilidade (1). Acesso oportuno e confiável = disponibilidade (2). Mesmos resultados com os mesmos dados = reprodutibilidade (3). Regras finitas de entrada → saída = algoritmo (4). Sequência 1 – 2 – 3 – 4 (B).|GAB=B
+5b|SKIP|nenhuma alternativa corresponde ao julgamento verificado (F – V – V)
+6b|info|Google Workspace — vantagens|V – V – F (B). Há coedição simultânea e integração entre Docs, Slides e Meet, mas o trabalho off-line é limitado: a suíte é essencialmente em nuvem.|GAB=B
+7b|info|Classificação de software|Windows = software básico (sistema). Excel = aplicativo. Antivírus = utilitário (B).|GAB=B
+8b|info|Hardware × software|Hardware é a parte física; software é o conjunto de instruções que faz o hardware funcionar de forma controlada (B).|GAB=B
+9b|info|Software livre|I e II verdadeiras; III falsa (C). Estudar e adaptar o programa é a liberdade 1; a liberdade 2 é redistribuir cópias.|GAB=C
+10b|info|Drivers|Drivers são os programas que fazem a comunicação entre o sistema operacional e o hardware (impressora, vídeo, rede) (A).|GAB=A
+1c|info|Windows — controle de permissões|Impedir desinstalações se faz em Contas de Usuário, dando aos usuários contas padrão, sem privilégio de administrador (B). Programas e Recursos é onde se desinstala.|GAB=B
+2c|info|Gerenciador de Tarefas|O Gerenciador de Tarefas mostra processos, desempenho e aplicativos de inicialização (C).|GAB=C
+4c|info|Atalho — Gerenciador de Tarefas|Ctrl + Shift + Esc abre direto o Gerenciador de Tarefas (A). Ctrl + Alt + Del abre a tela de segurança.|GAB=A
+5c|info|Lixeira|V – F – V (C). Restaurar este item recupera o arquivo; Shift + Delete apaga sem passar pela Lixeira. Ctrl + S é “salvar” nos aplicativos, não exclui da Lixeira.|GAB=C
+6c|info|Atalhos do Windows|Windows + L bloqueia a sessão e exige nova autenticação (C). Windows + E abre o Explorador; Ctrl + P imprime; Ctrl + X recorta.|GAB=C
+9c|info|Atalhos do Windows 11|Windows + S abre a pesquisa (C). Windows + V é o histórico da área de transferência; Windows + H, a digitação por voz.|GAB=C
+10c|info|Microsoft Defender|O antivírus nativo do Windows 10/11 é o Microsoft Defender (D).|GAB=D
+1d|info|Seleção de arquivos|Ctrl + clique seleciona itens não consecutivos; Shift + clique seleciona um intervalo contínuo (B).|GAB=B
+2d|info|Shift + Delete|Shift + Delete exclui o arquivo definitivamente, sem passar pela Lixeira (B).|GAB=B
+3c|info|Extensões de arquivo|jpg = imagem; txt = texto sem formatação (B).|GAB=B
+4d|info|Imagens raster × vetoriais|Só III está correta (C): JPEG, GIF e PNG são rasterizados (pixels). I e II trocam os conceitos — vetorial é que usa formas geométricas.|GAB=C
+5d|info|Extensão do Word|O formato padrão do Word é .docx (B).|GAB=B
+6d|info|Nova pasta|Ctrl + Shift + N cria uma nova pasta no Explorador de Arquivos (E).|GAB=E
+7c|info|Caracteres proibidos em nomes|O Windows não aceita \ / : * ? " < > e a barra vertical em nomes. Só “Fortaleza*.txt” é inválido; # e & são permitidos (B).|GAB=B
+8d|info|Arquivos e pastas|Só III está correta (B). Pastas podem conter subpastas, e qualquer usuário cria arquivos na própria Área de Trabalho.|GAB=B
+9d|info|Desfazer|Ctrl + Z desfaz a última ação, inclusive mover pastas (E). Ctrl + Y refaz.|GAB=E
+10d|info|Caminho da Área de Trabalho|A pasta do Desktop do usuário fica em C:\Users\Fulano\Desktop, então Seguros está em C:\Users\Fulano\Desktop\Seguros (A).|GAB=A
+1e|info|Navegador — atualizar|O botão ↻ recarrega a página atual (B).|GAB=B
+4e|info|Internet, intranet, extranet; navegadores|Ctrl + T abre nova aba nos principais navegadores (B). A extranet é a intranet com acesso externo controlado. O Edge usa Blink, como o Chrome, e não o Gecko do Firefox. Webmail é o acesso pelo navegador.|GAB=B
+5e|info|Cookies|Cookies são pequenos arquivos guardados no cliente, com informações da navegação: sessão, preferências, carrinho (D).|GAB=D
+6e|info|Chrome — Ctrl + T|Ctrl + T abre nova guia; Ctrl + N, nova janela; Ctrl + Shift + N, janela anônima (B).|GAB=B
+7d|info|Configurações do Chrome|O Chrome permite limpar dados de navegação, bloquear pop-ups e redirecionamentos e alterar o tamanho da fonte: I, II e III (E).|GAB=E
+8e|info|Mecanismos de pesquisa|Bing e DuckDuckGo são buscadores configuráveis no Chrome. Meet e Forms são aplicativos do Google, não buscadores (B).|GAB=B
+9e|info|Operadores de busca do Google|O sinal de menos (−) antes da palavra a exclui dos resultados (B). Aspas fazem busca exata; site: restringe o domínio.|GAB=B
+10e|info|Firefox|O Mozilla Firefox é de código aberto e tem grande catálogo de extensões (C).|GAB=C
+1f|info|Outlook × Thunderbird|F – V – V (A). O Outlook é proprietário, da Microsoft; só o Thunderbird é software livre.|GAB=A
+2e|info|Correio eletrônico|I e III corretas (C). O e-mail é assíncrono: remetente e destinatário não precisam estar conectados ao mesmo tempo.|GAB=C
+3d|info|Outlook — limpeza de caixa|I e II corretas (B). Limpar itens antigos (AutoArquivar) move os itens para um arquivo .pst, não os renomeia.|GAB=B
+4f|info|Filtro de spam|O filtro de spam bloqueia ou separa mensagens indesejadas ou suspeitas (B). Não anexa arquivos nem criptografa.|GAB=B
+5f|info|Cco|No Cco (cópia carbono oculta) o endereço não aparece para os demais destinatários (C).|GAB=C
+6f|info|SMTP, POP3, IMAP|Baixar e apagar do servidor = POP3 (2). Transferir entre servidores = SMTP (1). Acessar mantendo no servidor = IMAP (3). Sequência 2, 1, 3 (C).|GAB=C
+7e|info|Portas de e-mail|IMAP usa a porta 143 sem criptografia e 993 com SSL/TLS (C). 21 = FTP; 80 = HTTP; 443 = HTTPS.|GAB=C
+8f|info|IMAP × POP3|O IMAP trabalha com as mensagens no servidor e sincroniza vários dispositivos; o POP3 baixa as mensagens para o dispositivo (D).|GAB=D
+9f|info|SMTP|O SMTP encaminha as mensagens do servidor de origem ao servidor de destino (envio) (D).|GAB=D
+10f|info|Webmail|Webmail é o acesso ao e-mail pelo navegador (E).|GAB=E
+1g|info|Malwares|As três estão corretas (E): CoolWebSearch é um spyware sequestrador de navegador; keylogger captura teclas digitadas; ransomware bloqueia o acesso até o pagamento do resgate.|GAB=E
+2f|info|Worm × cavalo de Troia|O worm se replica sozinho pela rede. O cavalo de Troia não se replica: depende de ser executado pelo usuário, disfarçado de programa legítimo (B).|GAB=B
+3e|info|Cavalo de Troia|O código malicioso veio embutido num e-mail aparentemente legítimo e foi executado pela própria vítima. Depois passou a espionar e enviar dados: comportamento típico de trojan (A).|GAB=A
+4g|info|Ransomware|O ransomware criptografa os dados e exige resgate pela chave (A). B é phishing; C é DoS.|GAB=A
+5g|info|Golpes na Internet|V – V – V (E): clonagem de voz com IA; o GoPix troca o código Pix copiado pelo do golpista; mensagens falsas no WhatsApp em nome de empresas.|GAB=E
+6g|info|Riscos da IoT|O maior risco é a falta de padronização entre fabricantes, que abre brechas de segurança e expõe dispositivos a ataques (B).|GAB=B
+7f|info|Ransomware|Malware que criptografa arquivos e cobra resgate em criptomoeda é ransomware (E).|GAB=E
+8g|info|Adware|Adware exibe publicidade indesejada, redireciona buscas e coleta dados para anunciantes (E).|GAB=E
+9g|info|Rootkit|As três estão corretas (E): o rootkit dá acesso não autorizado, se esconde no sistema e permite manipular e roubar dados.|GAB=E
+10g|info|Arquivos perigosos|Arquivos .exe são executáveis e podem rodar código malicioso direto (B).|GAB=B

@@ -12,3 +12,9 @@ Thumbs.db
 
 # imagens de referência locais
 /*.jpg
+
+# Material licenciado do curso preparatório (apostilas e texto extraído) — nunca versionar
+material/
+material_txt/
+curso/extraidas.json
+curso/*.txt

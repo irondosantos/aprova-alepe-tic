@@ -1,0 +1,13 @@
+# Raciocínio Lógico — Questões 1 (gabarito da lista, conferido)
+1|rlm|Combinatória — divisão em grupos com restrições|Se E e F formassem o grupo de 2, A e B ficariam juntos no grupo de 4 — proibido. Logo E e F estão no grupo de 4, junto com um entre A/B (2 escolhas) e um entre C/D (2 escolhas): 2 × 2 = 4 (B).
+2|rlm|Princípio multiplicativo — escolha por categorias|Escolhem-se 3 das 4 amostras e um item de cada: 5·3·2 + 5·3·1 + 5·2·1 + 3·2·1 = 30 + 15 + 10 + 6 = 61 (C).
+3|rlm|Princípio multiplicativo — números com zero|Centena não pode ser 0 (5 opções); dezena e unidade aceitam os 6 algarismos (repetição permitida): 5 × 6 × 6 = 180 (D).
+4|rlm|Princípio multiplicativo — palíndromos|Um palíndromo de 6 algarismos fica definido pelos 3 primeiros: 9 (sem zero) × 10 × 10 = 900 (B).
+5|rlm|Permutação — união de eventos|n(A ∪ B) = n(A) + n(B) − n(A ∩ B): 5! + 5! − 4! = 120 + 120 − 24 = 216 (A).
+6|rlm|Combinação simples|Dupla não tem ordem: C(8,2) = 8·7/2 = 28 (B).
+7|rlm|Combinação — complementar|Total de segmentos C(20,2) = 190; azuis C(16,2) = 120; verdes = 190 − 120 = 70 (D).
+8|rlm|Combinação — distribuição em quartos distintos|Escolhe-se o trio do quarto triplo C(7,3) = 35, depois a dupla de um quarto duplo C(4,2) = 6; a última dupla fica definida: 35 × 6 = 210 (D).|Durante uma viagem, sete amigos (A, B, C, D, E, F e G) reservaram três quartos diferentes de um mesmo hotel. Um desses quartos foi reservado para três pessoas e os demais, para duas pessoas cada. A quantidade total de possíveis distribuições distintas dessas sete pessoas nesses quartos é:
+9|rlm|Permutação com bloco|As 3 amigas formam um bloco (3! arranjos internos). Bloco + André + Bruno + a poltrona vazia = 4 unidades: 4! = 24. Total 24 × 6 = 144 (C).|Em uma fila de cinema há 6 poltronas vazias em sequência. Os irmãos André e Bruno e as amigas Maria, Nina e Paula vão ocupar 5 desses 6 lugares, e as amigas querem se sentar uma ao lado da outra. O número de maneiras diferentes em que as 5 pessoas podem se sentar é igual a:
+10|rlm|Permutação — complementar|Total 5! = 120. Vogais (E, A) juntas: bloco + 3 consoantes = 4! × 2 = 48. Sem vogais juntas: 120 − 48 = 72 (B).
+11|rlm|Combinação — elementos não adjacentes|As 4 letras A criam 5 espaços (antes, entre e depois); escolhem-se 2 deles para os B: C(5,2) = 10 (E).|Em seis quadradinhos dispostos em linha deverão ser colocadas quatro letras A e duas letras B, uma letra em cada quadradinho. Se as duas letras B não ficam juntas, o número de maneiras em que essas seis letras podem ficar dispostas é:
+12|rlm|Permutação circular|Fixe o pai numa cadeira (elimina as rotações). A mãe não pode ficar nas 2 vizinhas: 3 opções. Os filhos ocupam 2 das 4 cadeiras restantes, com ordem: 4 × 3 = 12. Total 3 × 12 = 36 (D).

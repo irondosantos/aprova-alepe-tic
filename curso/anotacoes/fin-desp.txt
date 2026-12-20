@@ -1,0 +1,14 @@
+# Direito Financeiro — Despesa (gabarito elaborado pelo app)
+1|fin|Despesa extraorçamentária|Consignações em folha (retenções de terceiros, como pensão alimentícia e empréstimos) são extraorçamentárias, porque o ente só repassa valores alheios. O 13º e a contribuição patronal são despesas orçamentárias (B).|GAB=B
+2|SKIP|depende de quadro não reproduzido
+3|fin|Natureza da despesa — código C.G.MM.EE.DD|O 1º dígito é a categoria econômica: 3 = despesas correntes, 4 = despesas de capital (B). Depois vêm o grupo de natureza da despesa (G), a modalidade de aplicação (MM) e o elemento (EE), que indica o objeto do gasto. DEA é um elemento, não uma categoria.|GAB=B
+4|fin|Grupo de natureza da despesa|Contribuições e subvenções enquadram-se no GND 3 — outras despesas correntes (D). Aplicações diretas são modalidade de aplicação, não GND.|GAB=D
+5|fin|Despesas correntes — Lei 4.320, art. 12|Subvenções sociais e econômicas são transferências correntes (A). Aquisição de imóveis e aumento de capital são inversões financeiras; auxílios para obras são transferências de capital; concessão de empréstimos é inversão financeira.|GAB=A
+6|fin|Classificação da despesa|F – F – F (E). Juros são despesa corrente, mas amortização é despesa de capital. Comprar um terreno para construir uma escola é investimento (art. 12, § 4º). Inativos e pensionistas são transferências correntes.|GAB=E
+7|fin|Classificação da despesa e da receita|Terreno para construir um prédio é investimento, pois integra a obra (art. 12, § 4º, da Lei 4.320) (B). Telefone e expediente são custeio; diárias e passagens são correntes; alienação de bens é receita de capital; serviços são receita corrente.|GAB=B
+8|SKIP|depende de quadro não reproduzido
+9|fin|Estágios da despesa|Lei 4.320, art. 62: o pagamento só ocorre quando ordenado, após a regular liquidação (E). Despesa de montante incerto admite empenho por estimativa; o empenho global é permitido. C descreve o empenho e D, a liquidação.|GAB=E
+10|fin|Sequência da despesa|Fixação na LOA → empenho → liquidação → ordem de pagamento → pagamento (D).|GAB=D
+11|fin|Liquidação|A verificação do direito do credor, com base na nota fiscal e no atestado de prestação do serviço, é a liquidação (art. 63) (D).|GAB=D
+12|fin|Créditos adicionais × fixação|Créditos adicionais alteram as autorizações de despesa da LOA e, por isso, ligam-se ao estágio de fixação da despesa (planejamento), não aos de execução (B).|GAB=B
+13|fin|Empenho e nota de empenho|O art. 60 veda despesa sem prévio empenho, sem exceções. O § 1º permite, em casos especiais, dispensar apenas a nota de empenho (A). O empenho consome a dotação com ou sem nota, e créditos extraordinários também limitam o empenho.|GAB=A

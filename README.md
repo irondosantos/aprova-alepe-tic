@@ -9,10 +9,11 @@ Abra `app/index.html` no navegador (duplo clique). O app não precisa de instala
 | Tela | O que faz |
 |---|---|
 | Painel | Recomenda o próximo tópico (peso × o quanto falta dominar) e inicia uma **sessão 20/80** cronometrada: 20% de teoria, 80% de questões |
-| Trilha | 21 tópicos em dois blocos: **Conhecimentos Gerais** (Português, RLM, Constitucional, Administrativo, Processo Legislativo) e **TI**, em ordem de peso e dificuldade |
-| Questões | Resolvedor com filtros (tópico, origem, banca, formato, situação). Origem: provas reais, inéditas, **atualidades da semana** ou **simulado ALEPE**. Mostra assunto, texto de apoio, gabarito e comentário |
+| Trilha | 25 tópicos em dois blocos: **Conhecimentos Gerais** (Português, RLM, Constitucional, Administrativo, AFO, Penal, Processo Penal, Informática, Processo Legislativo) e **TI**, em ordem de peso e dificuldade |
+| Questões | Resolvedor com filtros (tópico, origem, banca, formato, situação). Origem: provas reais, inéditas, **listas do curso preparatório**, **atualidades da semana** ou **simulado ALEPE**. Mostra assunto, texto de apoio, gabarito e comentário |
 | Provas reais | 42 provas (2020–2026) para resolver inteiras, na ordem oficial e com cronômetro |
 | Simulado | Sorteio ponderado por peso, filtrável por conteúdo (gerais/TI), origem e banca |
+| Curso | Notas de estudo de 9 matérias (45 aulas) na sequência do curso preparatório da ALEPE, com link para as questões das listas |
 | Atualidades | Lotes semanais de questões inéditas sobre notícias de TIC cobráveis em Assembleia, com as fontes |
 | Discursivas | 12 discursivas **reais** (FGV/ALEGO 2026 e IDECAN/ALECE 2026) e 7 estudos de caso inéditos, com correção pelo espelho ou opcionalmente por IA |
 | Revisão | Fila com as questões erradas |
@@ -26,7 +27,8 @@ Abra `app/index.html` no navegador (duplo clique). O app não precisa de instala
 | Simulado preparatório ALEPE (estilo FGV, **gabarito elaborado pelo app**) | 65 |
 | Questões **inéditas** de TI e de conhecimentos gerais (explicação por alternativa) | 173 |
 | **Atualidades TIC da semana** (lote de 07 a 13/12/2026) | 12 |
-| **Total** | **1.926** |
+| Questões de provas públicas usadas nas **listas do curso preparatório** (206 com gabarito elaborado pelo app) | 426 |
+| **Total** | **2.352** |
 
 ### Provas reais incorporadas
 
@@ -59,6 +61,21 @@ Cada linha de `anotacoes/*.txt` segue o formato `número|tópico|assunto|coment�
 
 Os gabaritos são lidos com cuidado para não invadir o cargo seguinte no mesmo PDF (FUMARC: corte no próximo `CADERNO`; VUNESP: corte no próximo `NNN. PROVA`).
 
+### Material do curso preparatório
+
+As apostilas do curso (`material/`) são material licenciado e **não são versionadas** (`material/`, `material_txt/` e `curso/extraidas.json` estão no `.gitignore`). No app entram apenas:
+
+- notas de estudo escritas pelo app, seguindo a sequência de aulas (`app/js/data/material-curso*.js`);
+- as questões de **provas públicas** das listas (FGV, FCC etc.), com assunto e comentário próprios.
+
+```
+cd curso
+python extrair.py && python dedup.py   # material_txt/c → extraidas.json (local)
+python montar.py                       # extraidas.json + anotacoes/*.txt → app/js/data/questoes-curso.js
+```
+
+Formato da anotação: `chave|tópico|assunto|comentário[|enunciado substituto][|alternativas ;; separadas][|GAB=X]` ou `chave|SKIP|motivo`. Questões que dependem de tabela/figura perdida ou ambíguas foram puladas.
+
 ### Atualidades da semana
 
 As questões ficam em `app/js/data/questoes-semana.js`. Para publicar uma nova semana, acrescente um objeto em `window.SEMANAS` (id, período, título e fontes) e as questões com `semana: "<id>"`, `fonte` (URL da notícia) e `exp` com uma explicação por alternativa.
@@ -72,9 +89,12 @@ app/                         aplicativo (HTML + JS, sem build)
   js/data/questoes-reais.js  GERADO — provas 2025–2026 (provas/)
   js/data/questoes-reais-2.js GERADO — provas 2020–2026 e simulado (provas2/)
   js/data/questoes-semana.js atualidades TIC semanais
+  js/data/questoes-curso.js  GERADO — listas do curso preparatório (curso/)
+  js/data/material-curso*.js notas de estudo por matéria/aula
   js/data/discursivas*.js    discursivas inéditas e reais
 editais/                     editais baixados (2014–2025)
 provas/                      cadernos 2025–2026, extratores e anotações
 provas_ALE-PE/               cadernos e gabaritos enviados pelo usuário (2020–2026)
 provas2/                     extrator, anotações e builder dessas provas
+curso/                       extrator, anotações e builder das listas do curso (apostilas fora do git)
 ```

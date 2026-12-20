@@ -1,0 +1,11 @@
+# Raciocínio Lógico — Probabilidades (gabarito elaborado pelo app)
+1|rlm|Probabilidade — espaço amostral de dados|Soma 18: (6,6,6) — 1 caso; soma 17: permutações de (6,6,5) — 3 casos. 4/216 ≈ 0,0185 ≈ 0,019 (A).|GAB=A
+2|rlm|Probabilidade — sorteio de pares|Fixado o par de Joana (15 pares possíveis para Laura), há 2 × 4 = 8 pares com exatamente um número em comum: 8/15 (E).|GAB=E
+3|rlm|Probabilidade — proporção|Brancas/total = 2/9 ⇒ total = 9k, brancas = 2k e pretas = 7k. Só 14 é múltiplo de 7 (A).|GAB=A
+4|SKIP|depende de quadro não reproduzido
+5|rlm|Probabilidade condicional|Múltiplos de 5 de 0 a 36: 0, 5, 10, 15, 20, 25, 30, 35 (8 números, o zero também é múltiplo). Vermelhos entre eles: 5, 25 e 30. P = 3/8 (C).|GAB=C
+6|rlm|Probabilidade condicional|P(estuda > 3 h, dado que usa redes) = 50/125 = 0,4 = 40% (B).|GAB=B
+7|rlm|Probabilidade — sem reposição|8/14 × 7/13 × 6/12 = 2/13 (B).|GAB=B
+8|rlm|Probabilidade — combinação|C(6,3)/C(10,3) = 20/120 = 1/6 (D).|GAB=D
+9|rlm|Probabilidade — paridade|Produto par e soma par só ocorrem se os dois números forem pares: (4/9) × (4/9) = 16/81 (C).|GAB=C
+10|rlm|Distribuição binomial|P(0) = 1/16 e P(1) = 4/16. P(mais de uma) = 1 − 5/16 = 11/16 = 0,6875 (D).|GAB=D

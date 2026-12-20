@@ -1,0 +1,16 @@
+# Processo Penal — aula 21.11 (ação penal) (gabarito elaborado pelo app)
+1|procpenal|Princípios da ação penal pública|A ação penal pública rege-se por oficialidade (órgão oficial: o MP), obrigatoriedade, indisponibilidade, indivisibilidade e intranscendência (B). Oportunidade, conveniência e disponibilidade são da ação privada.|GAB=B
+2|procpenal|Espécies de ação penal privada|A ação privada divide-se em exclusiva (comum), personalíssima e subsidiária da pública (A). A pública divide-se em incondicionada e condicionada (à representação ou à requisição do Ministro da Justiça).|GAB=A
+3|procpenal|Ação penal pública incondicionada|É promovida por denúncia do Ministério Público, sem depender de manifestação da vítima (D). A queixa é a peça da ação privada.|GAB=D
+5|procpenal|Decadência|A decadência é a perda do direito de queixa ou de representação pela inércia do titular no prazo legal, em regra 6 meses (art. 38 do CPP) (A).|GAB=A
+6|procpenal|Inquérito na ação condicionada|Na ação pública condicionada, o inquérito não pode ser iniciado sem a representação da vítima (art. 5º, § 4º) (D).|GAB=D
+7|procpenal|Ação penal — CPP|Todas corretas (A): há ação pública e privada; o MP não pode desistir (art. 42); com réu preso, a denúncia sai em 5 dias (art. 46); os requisitos da denúncia estão no art. 41.|GAB=A
+8|procpenal|Ação privada subsidiária da pública|Com a inércia do MP no prazo legal, a vítima pode oferecer queixa subsidiária (art. 5º, LIX, da CF; art. 29 do CPP). O MP pode aditá-la, repudiá-la e oferecer denúncia substitutiva (A).|GAB=A
+9|procpenal|Dispensabilidade do inquérito|O inquérito é dispensável: havendo prova da materialidade e indícios de autoria, o MP pode denunciar diretamente (arts. 12, 39, § 5º, e 46, § 1º) (C).|GAB=C
+10|procpenal|Lesão corporal leve — representação|Lei 9.099/1995, art. 88: a lesão leve depende de representação. A exceção é a violência doméstica contra a mulher, em que a ação é incondicionada (STF, ADI 4424) (D).|GAB=D
+11|procpenal|Acordo de não persecução penal (art. 28-A)|Não cabe ANPP quando couber transação penal (§ 2º, I) (E). Exige confissão formal; a vítima é intimada; o descumprimento pode justificar a recusa ao sursis processual; cumprido o acordo, o juiz declara extinta a punibilidade.|GAB=E
+14|procpenal|Ação penal — crimes contra a honra de servidor|Súmula 714 do STF: há legitimidade concorrente do ofendido (queixa) e do MP (ação condicionada à representação) nos crimes contra a honra de servidor em razão das funções (D). A representação é retratável até o oferecimento da denúncia.|GAB=D
+15|procpenal|Perempção (art. 60, III)|Deixar o querelante de comparecer, sem justificativa, a ato a que deva estar presente gera perempção e extinção da punibilidade, por força da disponibilidade da ação privada (B).|GAB=B
+16|SKIP|termo inicial do prazo do sucessor é controvertido na doutrina
+17|procpenal|Decadência do direito de queixa (art. 38)|Salvo disposição em contrário, o ofendido decai do direito de queixa ou representação se não o exercer em 6 meses, contados do dia em que souber quem é o autor do crime (C).|GAB=C
+18|procpenal|Exercício arbitrário das próprias razões (art. 345)|Sem emprego de violência, o crime só se processa mediante queixa (parágrafo único): a ação passa a ser privada (D).|GAB=D

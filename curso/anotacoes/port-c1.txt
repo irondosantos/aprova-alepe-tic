@@ -1,0 +1,60 @@
+# Língua Portuguesa — Caderno de questões 1 (gabarito do caderno, conferido)
+1|port|Parônimos — despender|O verbo é despender (gastar); “dispendia” é a forma adulterada (D). Dispêndio vem do latim, mas o verbo se escreve com E.
+2|port|Locuções adverbiais — à frente|O correto é “dar um passo à frente” (ou “para a frente”); “de frente” indica posição, não movimento (A). As demais locuções estão bem empregadas.
+3|port|Símbolos e abreviaturas|Símbolos de unidades não têm plural nem ponto: km, h, min, cm. Só “25 km” está correto (B).
+4|port|Ortografia — sessão × seção|Sessão (de cinema) é o tempo de duração de um evento; seção é divisão/repartição. “As seções de cinema” está errado (B).
+5|port|Acentuação — tonicidade|rubrica é paroxítona (sem acento) e êxtase é proparoxítona: tonicidades diferentes (D). Os demais pares têm a mesma classificação.
+6|port|Acentuação gráfica|hífen (paroxítona terminada em -n) e táctil (paroxítona terminada em -l) levam acento (C). Erros: maquinaria e rubrica são paroxítonas sem acento; barbaria não leva acento; ciclope é paroxítona (ci-clo-pe).
+7|port|Aonde × onde|Aonde indica movimento (ir a algum lugar) e já contém a preposição a; “para aonde” é redundante — o certo é “para onde” (B).
+8|port|Ortografia — sufixos -ssão/-ção|extração, demissão e intromissão estão corretas (D). Erros: ascensão, alegação, contenção, coação, retenção.
+9|port|Palavras com dupla prosódia|hieróglifo/hieroglifo admitem as duas pronúncias com o mesmo significado (E). Nas demais, a troca do acento muda a palavra (hábito/habito, palavra, magnífico).
+10|port|Concordância — bastante e o mais possível|“bastantes livros” (adjetivo variável) e “o mais desprendidos possível” (possível invariável após “o mais”) estão corretos (C). Erros: “tem havido” (haver impessoal), “cuja alça”, “precavessem” não existe, “devido ao atraso”.
+11|port|Ortoépia — dupla pronúncia|crisântemo/crisantemo e hieróglifo/hieroglifo admitem as duas pronúncias (A).
+12|port|Acordo Ortográfico — ditongos abertos|O Acordo retirou o acento dos ditongos abertos ÉI/ÓI em paroxítonas: jiboia, odisseia (B). Oxítonas e monossílabos (destróier é paroxítona com -r, caracóis, constrói, pastéis) mantêm.
+13|port|Ortografia|escombros e esplendor estão corretos (C). Erros: privilégio, entreter, pretexto, administrar.
+14|port|Parônimos — evocar × invocar|Para a banca, o contexto pede “invocar” (apelar ao heroísmo) e houve troca (B). Atenção: “evocar” (trazer à memória) também seria defensável.
+15|port|Parônimos — social × sociável|Humor “sociável” (afável) é o adequado; “social” refere-se à sociedade (E).
+16|port|Classes de palavras — substantivo|Em “os pobres estrangeiros”, estrangeiros é o núcleo (substantivo) qualificado por pobres (D). Nas demais, estrangeiro(s) é adjetivo.
+17|port|Oração adjetiva → adjetivo|“Um esforço que dura pouco” = efêmero (E). As outras trocas alteram o sentido (descontínuo é o oposto de “não para nunca”).
+18|port|Classes de palavras — “mais”|Em “mais tempo”, mais é pronome indefinido (determina o substantivo) (C). Nas demais, é advérbio de intensidade.
+20|SKIP|Depende do elemento sublinhado no caderno.
+21|port|Substantivo × adjetivo pela posição|Em “professora francesa”, o núcleo é professora; em “francesa professora”, o núcleo é francesa (B).
+22|port|Oração adjetiva → adjetivo|“O que não é possível remediar” = o irremediável (B).
+23|port|Gerúndio — simultaneidade|“Acordou, escrevendo uma reclamação” une ações sucessivas, não simultâneas (E).
+24|port|Tempos verbais — futuro do subjuntivo e imperativo|convier = futuro do subjuntivo (3ª sg.) e faze = imperativo (2ª sg.); o par correspondente é vir (futuro do subjuntivo de ver) / vê (imperativo) (E).
+25|port|Voz passiva sintética|“Julga-se o professor” = o professor é julgado: verbo transitivo direto + se (B).
+26|port|Coesão — marcas de continuidade|“Passamos” indica apenas a 1ª pessoa do plural, não que o trecho seja intermediário (D). As demais marcas (então, outra parte, a Academia) pressupõem texto anterior.
+27|port|Particípios abundantes|“Chego” não é particípio; chegar só tem “chegado” (C).
+28|port|Gerúndio de posterioridade|“Fugiu, sendo detido pouco depois” usa gerúndio para fato posterior — construção criticável (D).
+29|port|Futuro do pretérito — valores|Teria surgido = incerteza/hipótese; duraria = futuro em relação ao passado. Mesmo par em (A).
+30|port|Verbos derivados — entreter|entretiveram segue ter (C). Erros: privilégios, “cerca de” com número exato, “de encontro ao poste” (choque), reouveram.
+31|port|Conjugação verbal|“Nós vimos aqui” (presente de vir) (B). Erros: proveu, maquiam, optam, mobilia.
+32|port|Tempos verbais — mais-que-perfeito|“havia sabido” = “tinha sabido” = “soubera” (C).
+33|port|Futuro do subjuntivo × infinitivo|Em “Se chegar a tempo”, chegar é futuro do subjuntivo (oração condicional) (C).
+34|port|Voz passiva → ativa|Para a banca, (C) mantém o tempo e o sentido. Nas demais, a transposição muda o tempo (são herdadas → herdarão; é arruinada → arruinaram) ou a modalidade.
+35|port|Verbo de ligação — ficar|“Pode ficar cega” = tornar-se cega: mudança de estado (E).
+36|port|Voz passiva analítica|“O grupo no qual essas células foram mantidas” (A). Erros: havia (concordância), manteram, ênclise após pronome relativo, regência “que”.
+37|port|Presente atemporal × presente real|“agora se aprofunda” é presente do momento atual, não verdade atemporal (E).
+37b|port|Sinonímia — ver|“vendo a paisagem” = contemplando (A).
+38|port|Passiva sintética → analítica|Para a banca, (B) preserva tempo e sentido. Nas outras há troca de tempo (encontra → foi encontrado; elabore → fosse elaborado).
+39|port|Frases impessoais|“Todos ficaram contentes” tem sujeito determinado (todos) (D). As demais têm verbo impessoal ou sujeito indeterminado.
+40|port|Verbos de elocução|Para a banca, “gritou com o filho” é a seleção inadequada (D).
+41|port|Pleonasmo e topicalização|“É por isso que você está preocupado” não tem pronome redundante (B). As demais repetem o termo com pronome (anacoluto/pleonasmo).
+42|port|Colocação pronominal — próclise|A palavra negativa atrai o pronome: “não nos fizemos o bem” (B).
+43|port|Demonstrativos — catáfora|“isto:” anuncia o que vem depois (E). Nas demais, o demonstrativo está mal escolhido.
+44|port|Regência — agradar|Agradar (satisfazer) é transitivo indireto: “não lhe agradou” (D).
+45|port|Colocação pronominal|Não se inicia frase com pronome oblíquo: “Respeitá-los, acima de tudo,...” (D).
+46|port|Catáfora|Em “O problema maior é este: como ganhar...”, este antecipa o que será dito (B).
+48|port|Coesão — referente ausente|Os dois “o” (o conhecem, o amam) não têm antecedente na frase (C).
+49|port|Colocação pronominal|“ide-o lá buscar” é colocação aceita pela tradição gramatical (A). As demais (próclise a particípio/gerúndio, mesóclise ausente) são questionadas.
+50|port|Regência — o × lhe|Socorrer é transitivo direto: “os socorrerão” (A). Obedecer é indireto: “lhes obedecerão” está correto.
+51|port|Ordem direta|Sujeito + verbo + complemento: “O sorriso da filha adoça a fúria do pai” (C).
+52|port|Dois-pontos — explicação|Em (D), o que vem depois dos dois-pontos explica por que não há nada a fazer. Nas demais, especifica o termo anterior.
+53|port|Locuções prepositivas — valores|“a partir da jaula” = ponto de origem (D). Erros: à força de (causa/meio), a favor (posição), a ponto de (consequência), a fim de (finalidade).
+54|port|Complemento nominal|“o abastecimento da cidade” = abastecer a cidade: “da cidade” é complemento nominal (E).
+55|port|Paciente e objeto direto|O que foi confeccionado é “a praia de Copacabana em massa...”: objeto direto e paciente da ação (A).
+56|port|Sujeito agente|Em “todos os alunos os fizeram”, o sujeito (todos os alunos) pratica a ação (E).
+57|port|Análise sintática — Hino Nacional|“a própria morte” é objeto direto de “teme”, não de “adorar” (B é a incorreta).
+58|SKIP|Depende da preposição sublinhada no caderno.
+59|port|Agente identificado|Em “Vieram todos os funcionários”, o agente está identificado (E). As demais têm passiva sem agente, pronome indefinido ou sujeito indeterminado.
+60|port|Complemento nominal × adjunto adnominal|“do sistema nervoso” especifica o tipo de célula: adjunto adnominal (D). Nos demais, o termo completa um nome de ação (perda de, indutora de, expressão de, manipulação de).

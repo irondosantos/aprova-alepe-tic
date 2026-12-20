@@ -1,0 +1,7 @@
+# Raciocínio Lógico — Análise Combinatória (gabarito elaborado pelo app)
+1|rlm|Princípio multiplicativo — algarismo proibido|Sem o 5: o 1º algarismo tem 8 opções (nem 0 nem 5) e os outros 4 têm 9 cada: 8 × 9⁴ = 8 × 6561 = 52.488 (D).|GAB=D
+2|rlm|Combinação simples|Comissão não tem ordem: C(6,3) = 6·5·4/3! = 20 (D).|GAB=D
+3|rlm|Permutação com bloco|As 3 pessoas juntas viram 1 bloco: 5 unidades → 5! = 120, vezes 3! arranjos internos = 720 (D).|GAB=D
+4|rlm|Anagramas com repetição|MOTORAR tem 7 letras com O e R repetidos duas vezes: 7!/(2!·2!) = 5040/4 = 1.260 (C).|GAB=C
+5|rlm|Combinação — produto de escolhas|C(12,4) × C(8,2) = 495 × 28 = 13.860 (B).|GAB=B
+6|rlm|Combinação com repetição|Escolher 12 pacotes entre 5 marcas sem restrição: CR(5,12) = C(5+12−1, 12) = C(16,4) = 1.820 (D).|GAB=D

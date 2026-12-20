@@ -1,0 +1,10 @@
+# Direito Financeiro — Créditos adicionais (gabarito elaborado pelo app)
+1|fin|Créditos adicionais — espécies|Lei 4.320, art. 46: o ato de abertura indica a importância, a espécie e a classificação da despesa, até onde possível (D). Suplementar reforça dotação; especial atende despesa sem dotação específica; extraordinário, despesa urgente e imprevista. A vigência se limita ao exercício, ressalvada a reabertura.|GAB=D
+2|fin|Crédito suplementar — autorização em lei específica|Além da autorização genérica da LOA (art. 165, § 8º), o Legislativo pode autorizar suplementação por lei específica. Essa autorização é válida e não consome o limite de 25% previsto na LOA (C).|GAB=C
+3|fin|Fontes de créditos adicionais — anulação|A reserva de contingência é uma dotação global da LOA e pode ser anulada para cobrir créditos adicionais (C). Operação de crédito e superávit financeiro são fontes próprias, não dotações a anular.|GAB=C
+4|SKIP|depende de quadro não reproduzido
+4b|SKIP|depende de quadro não reproduzido
+4c|SKIP|depende de quadro não reproduzido
+5|fin|Fontes que ampliam o orçamento|Operações de crédito trazem recurso novo e aumentam o total do orçamento, como o superávit financeiro e o excesso de arrecadação (A). A anulação de dotações (inclusive da reserva de contingência) apenas remaneja valores.|GAB=A
+6|SKIP|depende de quadro não reproduzido
+7|fin|Excesso de arrecadação — apuração|Lei 4.320, art. 43, § 4º: na apuração do excesso de arrecadação utilizável, deduz-se a importância dos créditos extraordinários abertos no exercício (E).|GAB=E

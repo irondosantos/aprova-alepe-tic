@@ -1,0 +1,17 @@
+# Direito Penal 4 — crimes contra a Administração Pública (gabarito elaborado pelo app)
+2|penal|Peculato — pena (art. 312)|Peculato: reclusão de 2 a 12 anos, e multa (A).|GAB=A
+4|penal|Peculato mediante erro de outrem (art. 313)|Apropriar-se de dinheiro recebido, no exercício do cargo, por erro de outrem é peculato mediante erro de outrem, ou peculato-estelionato (C).|GAB=C
+5|penal|Corrupção ativa (art. 333)|O particular que oferece vantagem indevida a funcionário público para que omita ato de ofício comete corrupção ativa (A).|GAB=A
+8|penal|Corrupção passiva (art. 317)|O funcionário que solicita vantagem indevida em razão da função comete corrupção passiva (C). Se exigisse, seria concussão.|GAB=C
+11|SKIP|enunciado incompleto (afirmativas I e II não reproduzidas)
+12|penal|Concussão (art. 316)|Exigir vantagem indevida em razão da função é concussão (D). Excesso de exação refere-se a tributo ou contribuição.|GAB=D
+13|penal|Crimes funcionais — afirmativa incorreta|D descreve advocacia administrativa (art. 321), não prevaricação. Prevaricar é retardar, deixar de praticar ou praticar ato de ofício contra a lei, para satisfazer interesse ou sentimento pessoal (art. 319) (D).|GAB=D
+14|penal|Prevaricação (art. 319)|Retardar o ato de ofício só por antipatia (sentimento pessoal), sem vantagem econômica, é prevaricação (D).|GAB=D
+15|penal|Concussão (art. 316)|“Exigir, para si ou para outrem, direta ou indiretamente, ainda que fora da função ou antes de assumi-la, mas em razão dela, vantagem indevida” é a concussão (B).|GAB=B
+16|penal|Condescendência criminosa (art. 320)|Deixar, por indulgência, de responsabilizar subordinado: detenção de 15 dias a 1 mês, ou multa (A).|GAB=A
+17|penal|Corrupção passiva (art. 317)|Solicitar ou receber vantagem indevida, ou aceitar promessa dela, em razão da função (B). A é concussão; C, peculato; D, corrupção ativa.|GAB=B
+18|penal|Prevaricação × condescendência|Deixar de praticar ato de ofício (a interdição) por amizade — sentimento pessoal — é prevaricação (B). A condescendência criminosa é deixar de responsabilizar subordinado.|GAB=B
+19|penal|Corrupção ativa × passiva|As duas partes trocam os conceitos (D). A corrupção passiva é do funcionário que solicita ou recebe; a ativa, do particular que oferece ou promete.|GAB=D
+20|penal|Peculato-apropriação|O servidor que se apropria do adiantamento recebido em razão do cargo comete peculato (A).|GAB=A
+21|penal|Peculato — concurso de particular|Omar desviou valores que detinha em razão do cargo: peculato próprio, na modalidade desvio. Paulina ajustou toda a dinâmica e conhecia a condição de funcionário, que, sendo elementar do crime, se comunica a ela (art. 30). Ambos respondem por peculato próprio (A).|GAB=A
+22|penal|Corrupção passiva|O juiz que solicita dinheiro, ainda que fora da função, para decidir de certo modo comete corrupção passiva (B).|GAB=B

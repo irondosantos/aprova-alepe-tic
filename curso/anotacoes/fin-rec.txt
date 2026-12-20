@@ -1,0 +1,10 @@
+# Direito Financeiro — Receita (gabarito elaborado pelo app)
+1|fin|Receitas orçamentárias × extraorçamentárias|Cauções e operações de ARO são ingressos extraorçamentários (C). Alienação de bens é receita de capital. As receitas orçamentárias pertencem ao Estado e integram a LOA. O IRRF retido por Estados e Municípios pertence a eles (arts. 157, I, e 158, I).|GAB=C
+3|SKIP|alternativas C e D defensáveis — questão ambígua
+4|fin|Receita originária — concessão de uso|O valor da outorga pelo uso de bem público é receita orçamentária, que pertence ao ente, e originária, porque vem da exploração do patrimônio, sem poder de império (C).|GAB=C
+5|fin|Receita em sentido amplo|A ARO é um ingresso extraorçamentário — empréstimo de curto prazo a ser quitado no próprio exercício. Só aparece na acepção ampla de receita (E). Emissão de títulos é operação de crédito orçamentária.|GAB=E
+6|fin|Superávit do orçamento corrente|Lei 4.320, art. 11, § 3º: o superávit do orçamento corrente é receita de capital e indica a parcela da receita corrente disponível para financiar despesas de capital sem endividamento (B).|GAB=B
+7|fin|Codificação da natureza da receita|No código 1.2.1.5..., o 1 é a categoria (corrente), o 2 é a origem (contribuições) e o 1 seguinte é a espécie (contribuições sociais) (B).|GAB=B
+8|SKIP|depende de quadro não reproduzido
+9|fin|Regime orçamentário da receita|Lei 4.320, art. 35: pertencem ao exercício as receitas nele arrecadadas (regime de caixa). O lançamento só ocorre nas receitas que o admitem, como os tributos (B). O recolhimento é a entrega à conta do Tesouro.|GAB=B
+10|fin|Etapas da receita|II e III corretas (D). I está errada: a unidade de tesouraria (conta única) relaciona-se ao recolhimento, não à arrecadação. A previsão da receita precede a fixação da despesa, e uma doação em espécie dispensa lançamento.|GAB=D

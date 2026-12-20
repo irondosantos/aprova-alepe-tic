@@ -1,0 +1,11 @@
+# Direito Financeiro — LRF parte 1 (gabarito elaborado pelo app)
+1|fin|LRF — finalidade|A LC 101/2000 estabeleceu normas de finanças públicas voltadas à responsabilidade na gestão fiscal: é a Lei de Responsabilidade Fiscal (A).|GAB=A
+2|fin|LRF — pilares|A gestão fiscal responsável pressupõe ação planejada e transparente, controle e responsabilização (art. 1º, § 1º) (B). A LRF alcança as estatais dependentes, não as independentes. É lei complementar nacional, não reforma constitucional, e não revogou a Lei 4.320.|GAB=B
+3|fin|Receita corrente líquida — Estados|LRF, art. 2º, IV, “b”: nos Estados, deduzem-se da receita corrente as parcelas entregues aos Municípios por determinação constitucional (E). Estatais não são entes da Federação, e a RCL é apurada por ente.|GAB=E
+4|fin|Receita corrente líquida — base da reserva de contingência|A reserva de contingência é fixada em percentual da RCL (art. 5º, III). A RCL soma as receitas correntes — tributárias, patrimoniais, de serviços etc. — arrecadadas no mês de referência e nos onze anteriores, excluídas as duplicidades (art. 2º, § 3º). Só C respeita essa regra (C).|GAB=C
+5|fin|Receita corrente líquida — base da reserva de contingência|Mesma regra da RCL (art. 2º, § 3º): receitas correntes, como as patrimoniais, arrecadadas no mês e nos onze anteriores, excluídas as duplicidades (C). As demais erram o período (doze meses anteriores), o regime (lançadas) ou a categoria (capital).|GAB=C
+6|fin|Anexo de Metas Fiscais (art. 4º, § 2º)|O AMF contém, entre outros itens, o demonstrativo da margem de expansão das despesas obrigatórias de caráter continuado (inciso V) (B).|GAB=B
+7|fin|Anexo de Metas Fiscais — previdência|A avaliação financeira e atuarial dos regimes de previdência integra o Anexo de Metas Fiscais da LDO (art. 4º, § 2º, IV, “a”) (D).|GAB=D
+8|fin|Reserva de contingência (art. 5º, III)|A LOA contém reserva de contingência fixada com base na RCL. A forma de utilização e o montante são definidos na LDO (E).|GAB=E
+9|fin|Limitação de empenho (art. 9º)|Não são objeto de limitação as despesas que constituam obrigações constitucionais e legais, inclusive o serviço da dívida, e as ressalvadas pela LDO (§ 2º) (C). Os critérios da limitação são os da LDO, e a avaliação das metas em audiência pública é quadrimestral.|GAB=C
+10|SKIP|resposta depende de dispositivo não confirmado
